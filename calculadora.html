@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Financiera | Finanzas Pro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="contenedor-header">
+      <h1>Calculadora Financiera</h1>
+      <p>Calcula interés simple, compuesto, ROI y punto de equilibrio.</p>
+    </div>
+  </header>
+
+  <nav class="menu-principal">
+    <a href="index.html">Inicio</a>
+    <a href="estado-resultados.html">Estado de Resultados</a>
+    <a href="balance-general.html">Balance General</a>
+    <a href="flujo-efectivo.html">Flujo de Efectivo</a>
+    <a href="calculadora.html" class="activo">Calculadora</a>
+    <a href="teoria.html">Teoría</a>
+    <a href="ejercicios.html">Ejercicios</a>
+  </nav>
+
+  <main class="contenido">
+    <section class="modulo pequeño">
+      <h2>Interés simple</h2>
+      <div class="formulario">
+        <label for="capitalSimple">Capital</label>
+        <input type="number" id="capitalSimple" placeholder="Capital inicial">
+
+        <label for="tasaSimple">Tasa anual (%)</label>
+        <input type="number" id="tasaSimple" placeholder="Tasa en porcentaje">
+
+        <label for="tiempoSimple">Tiempo (años)</label>
+        <input type="number" id="tiempoSimple" placeholder="Tiempo en años">
+
+        <button type="button" onclick="calcularInteresSimple()">Calcular interés simple</button>
+      </div>
+      <p class="resultado" id="resultadoInteresSimple">Interés simple: -</p>
+    </section>
+
+    <section class="modulo pequeño">
+      <h2>Interés compuesto</h2>
+      <div class="formulario">
+        <label for="capitalCompuesto">Capital</label>
+        <input type="number" id="capitalCompuesto" placeholder="Capital inicial">
+
+        <label for="tasaCompuesto">Tasa anual (%)</label>
+        <input type="number" id="tasaCompuesto" placeholder="Tasa en porcentaje">
+
+        <label for="periodosCompuesto">Períodos por año</label>
+        <input type="number" id="periodosCompuesto" placeholder="Número de períodos">
+
+        <label for="tiempoCompuesto">Tiempo (años)</label>
+        <input type="number" id="tiempoCompuesto" placeholder="Tiempo en años">
+
+        <button type="button" onclick="calcularInteresCompuesto()">Calcular interés compuesto</button>
+      </div>
+      <p class="resultado" id="resultadoInteresCompuesto">Monto compuesto: -</p>
+    </section>
+
+    <section class="modulo pequeño">
+      <h2>ROI</h2>
+      <div class="formulario">
+        <label for="gananciaROI">Ganancia</label>
+        <input type="number" id="gananciaROI" placeholder="Ganancia neta">
+
+        <label for="inversionROI">Inversión</label>
+        <input type="number" id="inversionROI" placeholder="Monto invertido">
+
+        <button type="button" onclick="calcularROI()">Calcular ROI</button>
+      </div>
+      <p class="resultado" id="resultadoROI">ROI: -</p>
+    </section>
+
+    <section class="modulo pequeño">
+      <h2>Punto de Equilibrio</h2>
+      <div class="formulario">
+        <label for="costosFijos">Costos fijos</label>
+        <input type="number" id="costosFijos" placeholder="Costos fijos totales">
+
+        <label for="precioUnitario">Precio por unidad</label>
+        <input type="number" id="precioUnitario" placeholder="Precio de venta unitario">
+
+        <label for="costoVariableUnitario">Costo variable unitario</label>
+        <input type="number" id="costoVariableUnitario" placeholder="Costo variable por unidad">
+
+        <button type="button" onclick="calcularPuntoEquilibrio()">Calcular punto de equilibrio</button>
+      </div>
+      <p class="resultado" id="resultadoEquilibrio">Unidades para equilibrio: -</p>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Finanzas Pro | Calculadora Financiera</p>
+  </footer>
+
+  <script src="js/calculos.js"></script>
+</body>
+</html>

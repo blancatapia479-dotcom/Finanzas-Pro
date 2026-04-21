@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estado de Resultados | Finanzas Pro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="contenedor-header">
+      <h1>Estado de Resultados</h1>
+      <p>Practica ingresos, costos, gastos y utilidad neta.</p>
+    </div>
+  </header>
+
+  <nav class="menu-principal">
+    <a href="index.html">Inicio</a>
+    <a href="estado-resultados.html" class="activo">Estado de Resultados</a>
+    <a href="balance-general.html">Balance General</a>
+    <a href="flujo-efectivo.html">Flujo de Efectivo</a>
+    <a href="calculadora.html">Calculadora</a>
+    <a href="teoria.html">Teoría</a>
+    <a href="ejercicios.html">Ejercicios</a>
+  </nav>
+
+  <main class="contenido">
+    <section class="modulo">
+      <h2>Calcula la utilidad neta</h2>
+      <div class="formulario">
+        <label for="ingresos">Ingresos</label>
+        <input type="number" id="ingresos" placeholder="Ingrese el total de ingresos">
+
+        <label for="costos">Costos</label>
+        <input type="number" id="costos" placeholder="Ingrese el total de costos">
+
+        <label for="gastos">Gastos</label>
+        <input type="number" id="gastos" placeholder="Ingrese el total de gastos">
+
+        <button type="button" onclick="calcularUtilidad()">Calcular utilidad</button>
+      </div>
+
+      <p class="resultado" id="resultadoEstadoResultados">Utilidad neta: -</p>
+    </section>
+
+    <section class="info">
+      <h3>Fórmula</h3>
+      <p>Utilidad neta = Ingresos - Costos - Gastos</p>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Finanzas Pro | Módulo de Estado de Resultados</p>
+  </footer>
+
+  <script src="js/calculos.js"></script>
+</body>
+</html>

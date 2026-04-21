@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finanzas Pro | Simulador de Contaduría Pública</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="contenedor-header">
+      <h1>Finanzas Pro</h1>
+      <p>Simulador educativo de Contaduría Pública y Finanzas</p>
+    </div>
+  </header>
+
+  <nav class="menu-principal">
+    <a href="#inicio" class="activo">Inicio</a>
+    <a href="#estado-resultados">Estado de Resultados</a>
+    <a href="#balance-general">Balance General</a>
+    <a href="#flujo-efectivo">Flujo de Efectivo</a>
+    <a href="#calculadora">Calculadora</a>
+    <a href="#teoria">Teoría</a>
+    <a href="#ejercicios">Ejercicios</a>
+  </nav>
+
+  <main class="contenido">
+    <section id="inicio" class="hero-card">
+      <h2>Tu simulador profesional de Contaduría Pública y Finanzas</h2>
+      <p>Finanzas Pro te ayuda a practicar estados financieros, validar balances y analizar resultados con una interfaz moderna y fácil de usar.</p>
+      <div class="feature-list">
+        <div class="feature-item">
+          <span>Práctica interactiva</span>
+          <p>Resuelve ejercicios reales de Estado de Resultados, Balance General y Flujo de Efectivo.</p>
+        </div>
+        <div class="feature-item">
+          <span>Cálculos financieros</span>
+          <p>Calculadora de interés simple, compuesto, ROI y punto de equilibrio.</p>
+        </div>
+        <div class="feature-item">
+          <span>Aprendizaje guiado</span>
+          <p>Consulta teoría contable y casos prácticos desde una sola plataforma.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="estado-resultados" class="modulo">
+      <h2>Estado de Resultados</h2>
+      <p>Practica ingresos, costos, gastos y utilidad neta.</p>
+      <div class="formulario">
+        <label for="ingresos">Ingresos</label>
+        <input type="number" id="ingresos" placeholder="Ingrese el total de ingresos">
+
+        <label for="costos">Costos</label>
+        <input type="number" id="costos" placeholder="Ingrese el total de costos">
+
+        <label for="gastos">Gastos</label>
+        <input type="number" id="gastos" placeholder="Ingrese el total de gastos">
+
+        <button type="button" onclick="calcularUtilidad()">Calcular utilidad</button>
+      </div>
+      <p class="resultado" id="resultadoEstadoResultados">Utilidad neta: -</p>
+      <div class="info">
+        <h3>Fórmula</h3>
+        <p>Utilidad neta = Ingresos - Costos - Gastos</p>
+      </div>
+    </section>
+
+    <section id="balance-general" class="modulo">
+      <h2>Balance General</h2>
+      <p>Practica activos, pasivos y capital contable.</p>
+      <div class="formulario">
+        <label for="activos">Activos</label>
+        <input type="number" id="activos" placeholder="Ingrese activos totales">
+
+        <label for="pasivos">Pasivos</label>
+        <input type="number" id="pasivos" placeholder="Ingrese pasivos totales">
+
+        <label for="capital">Capital contable</label>
+        <input type="number" id="capital" placeholder="Ingrese capital contable">
+
+        <button type="button" onclick="validarBalance()">Validar balance</button>
+      </div>
+      <p class="resultado" id="resultadoBalance">Estado del balance: -</p>
+      <div class="info">
+        <h3>Estructura</h3>
+        <p>Activos = Pasivos + Capital Contable</p>
+      </div>
+    </section>
+
+    <section id="flujo-efectivo" class="modulo">
+      <h2>Flujo de Efectivo</h2>
+      <p>Simula entradas y salidas de dinero y calcula el flujo neto.</p>
+      <div class="formulario">
+        <label for="operaciones">Entradas por operaciones</label>
+        <input type="number" id="operaciones" placeholder="Entradas operativas">
+
+        <label for="inversiones">Entradas por inversiones</label>
+        <input type="number" id="inversiones" placeholder="Entradas de inversión">
+
+        <label for="financiamiento">Entradas por financiamiento</label>
+        <input type="number" id="financiamiento" placeholder="Entradas por financiamiento">
+
+        <label for="salidas">Salidas de efectivo</label>
+        <input type="number" id="salidas" placeholder="Salidas totales">
+
+        <button type="button" onclick="calcularFlujo()">Calcular flujo</button>
+      </div>
+      <p class="resultado" id="resultadoFlujo">Flujo neto: -</p>
+      <div class="info">
+        <h3>Resultado</h3>
+        <p>Flujo neto = Entradas totales - Salidas totales</p>
+      </div>
+    </section>
+
+    <section id="calculadora" class="modulo">
+      <h2>Calculadora Financiera</h2>
+      <p>Interés simple, compuesto, ROI y punto de equilibrio en un solo lugar.</p>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Interés simple</h3>
+          <div class="formulario">
+            <label for="capitalSimple">Capital</label>
+            <input type="number" id="capitalSimple" placeholder="Capital inicial">
+
+            <label for="tasaSimple">Tasa anual (%)</label>
+            <input type="number" id="tasaSimple" placeholder="Tasa en porcentaje">
+
+            <label for="tiempoSimple">Tiempo (años)</label>
+            <input type="number" id="tiempoSimple" placeholder="Tiempo en años">
+
+            <button type="button" onclick="calcularInteresSimple()">Calcular interés simple</button>
+          </div>
+          <p class="resultado" id="resultadoInteresSimple">Interés simple: -</p>
+        </article>
+
+        <article class="card">
+          <h3>Interés compuesto</h3>
+          <div class="formulario">
+            <label for="capitalCompuesto">Capital</label>
+            <input type="number" id="capitalCompuesto" placeholder="Capital inicial">
+
+            <label for="tasaCompuesto">Tasa anual (%)</label>
+            <input type="number" id="tasaCompuesto" placeholder="Tasa en porcentaje">
+
+            <label for="periodosCompuesto">Períodos por año</label>
+            <input type="number" id="periodosCompuesto" placeholder="Número de períodos">
+
+            <label for="tiempoCompuesto">Tiempo (años)</label>
+            <input type="number" id="tiempoCompuesto" placeholder="Tiempo en años">
+
+            <button type="button" onclick="calcularInteresCompuesto()">Calcular interés compuesto</button>
+          </div>
+          <p class="resultado" id="resultadoInteresCompuesto">Monto compuesto: -</p>
+        </article>
+
+        <article class="card">
+          <h3>ROI</h3>
+          <div class="formulario">
+            <label for="gananciaROI">Ganancia</label>
+            <input type="number" id="gananciaROI" placeholder="Ganancia neta">
+
+            <label for="inversionROI">Inversión</label>
+            <input type="number" id="inversionROI" placeholder="Monto invertido">
+
+            <button type="button" onclick="calcularROI()">Calcular ROI</button>
+          </div>
+          <p class="resultado" id="resultadoROI">ROI: -</p>
+        </article>
+
+        <article class="card">
+          <h3>Punto de equilibrio</h3>
+          <div class="formulario">
+            <label for="costosFijos">Costos fijos</label>
+            <input type="number" id="costosFijos" placeholder="Costos fijos totales">
+
+            <label for="precioUnitario">Precio por unidad</label>
+            <input type="number" id="precioUnitario" placeholder="Precio de venta unitario">
+
+            <label for="costoVariableUnitario">Costo variable unitario</label>
+            <input type="number" id="costoVariableUnitario" placeholder="Costo variable por unidad">
+
+            <button type="button" onclick="calcularPuntoEquilibrio()">Calcular punto de equilibrio</button>
+          </div>
+          <p class="resultado" id="resultadoEquilibrio">Unidades para equilibrio: -</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="teoria" class="texto">
+      <h2>Teoría Contable</h2>
+      <p>Conceptos clave para tus prácticas de estados financieros.</p>
+      <h3>Principios contables</h3>
+      <p>Conoce los principios básicos que guían los estados financieros, como la entidad económica, devengo, consistencia y revelación suficiente.</p>
+      <h3>Normas de información financiera (NIF)</h3>
+      <p>Las NIF establecen cómo registrar, medir y presentar la información contable para asegurar transparencia y comparabilidad.</p>
+      <h3>Estructura de los estados financieros</h3>
+      <ul>
+        <li><strong>Balance General</strong>: muestra activos, pasivos y capital.</li>
+        <li><strong>Estado de Resultados</strong>: presenta ingresos, costos, gastos y utilidades.</li>
+        <li><strong>Flujo de Efectivo</strong>: detalla entradas y salidas de efectivo por operaciones, inversiones y financiamiento.</li>
+      </ul>
+      <h3>Definiciones clave</h3>
+      <p><strong>Activo:</strong> recursos controlados por la entidad.</p>
+      <p><strong>Pasivo:</strong> obligaciones presentes que debe pagar.</p>
+      <p><strong>Capital contable:</strong> valor residual de los activos después de deducir pasivos.</p>
+      <p><strong>Utilidad neta:</strong> diferencia entre ingresos y costos y gastos.</p>
+    </section>
+
+    <section id="ejercicios" class="texto">
+      <h2>Ejercicios Contables</h2>
+      <p>Casos prácticos para registrar operaciones y preparar estados financieros.</p>
+      <article class="card">
+        <h3>Ejercicio 1: Registro de venta</h3>
+        <p>Una empresa vende mercadería por $8,000 al contado. Registra el asiento contable y determina el efecto en el Balance General.</p>
+        <p><strong>Asiento:</strong> Débito a Caja $8,000 / Crédito a Ventas $8,000</p>
+      </article>
+      <article class="card">
+        <h3>Ejercicio 2: Pago de gastos</h3>
+        <p>Se paga $1,500 de gastos administrativos con banco. Registra el asiento y calcula el impacto en el Estado de Resultados.</p>
+        <p><strong>Asiento:</strong> Débito a Gastos Administrativos $1,500 / Crédito a Banco $1,500</p>
+      </article>
+      <article class="card">
+        <h3>Ejercicio 3: Ajuste de inventarios</h3>
+        <p>Al final del periodo, el inventario final vale $12,000. Realiza el asiento de ajuste si el inventario inicial fue $10,000 y las compras fueron $7,000.</p>
+        <p><strong>Nota:</strong> Calcula el costo de ventas y ajusta el inventario.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Finanzas Pro | Contaduría Pública y Finanzas</p>
+  </footer>
+
+  <script src="js/calculos.js"></script>
+</body>
+</html>

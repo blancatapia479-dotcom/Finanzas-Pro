@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flujo de Efectivo | Finanzas Pro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="contenedor-header">
+      <h1>Flujo de Efectivo</h1>
+      <p>Simula entradas, salidas y calcula el flujo neto.</p>
+    </div>
+  </header>
+
+  <nav class="menu-principal">
+    <a href="index.html">Inicio</a>
+    <a href="estado-resultados.html">Estado de Resultados</a>
+    <a href="balance-general.html">Balance General</a>
+    <a href="flujo-efectivo.html" class="activo">Flujo de Efectivo</a>
+    <a href="calculadora.html">Calculadora</a>
+    <a href="teoria.html">Teoría</a>
+    <a href="ejercicios.html">Ejercicios</a>
+  </nav>
+
+  <main class="contenido">
+    <section class="modulo">
+      <h2>Calcula tu flujo neto</h2>
+      <div class="formulario">
+        <label for="operaciones">Entradas por operaciones</label>
+        <input type="number" id="operaciones" placeholder="Entradas operativas">
+
+        <label for="inversiones">Entradas por inversiones</label>
+        <input type="number" id="inversiones" placeholder="Entradas de inversión">
+
+        <label for="financiamiento">Entradas por financiamiento</label>
+        <input type="number" id="financiamiento" placeholder="Entradas por financiamiento">
+
+        <label for="salidas">Salidas de efectivo</label>
+        <input type="number" id="salidas" placeholder="Salidas totales">
+
+        <button type="button" onclick="calcularFlujo()">Calcular flujo</button>
+      </div>
+
+      <p class="resultado" id="resultadoFlujo">Flujo neto: -</p>
+    </section>
+
+    <section class="info">
+      <h3>Resultado</h3>
+      <p>Flujo neto = Entradas totales - Salidas totales</p>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Finanzas Pro | Módulo de Flujo de Efectivo</p>
+  </footer>
+
+  <script src="js/calculos.js"></script>
+</body>
+</html>
